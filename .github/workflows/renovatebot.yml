@@ -16,10 +16,10 @@ permissions:
 
 jobs:
   renovatebot-check:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     environment: security
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Run renovatebot
         uses: Consensys-Incorporated/github-actions/renovatebot@4c020386b7ad02c09f599629d9c688921e073d15 # main
